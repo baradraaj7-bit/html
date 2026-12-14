@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+    <title>Learning jQuery</title>
+
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <script type="text/javascript" src="jquery.min.js"></script>
+
+    <style>
+
+        
+
+    #submitButton {
+    height:50px;
+    margin-left:200px;
+    width:100px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        <form id>
+
+            <label for="email">Email</label>
+            <input name="email" />
+
+            <label for="phone">Telephone</label>
+            <input name="phone" />
+
+            <label for="pass">Password</label>
+            <input name="pass" type="password" />
+
+            <label for="pass">Confirm Password</label>
+            <input name="pass" type="password" />
+
+            <input id="submitButton" type="submit" value="Submit" />
+
+        </form>
+
+    </div>
+
+<script>
+
+
+</script>
+
+</body>
+</html>
